@@ -1,0 +1,57 @@
+
+.gameboard{
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  margin-bottom: .8rem;
+}
+.gameboard-row{
+  display: flex;
+  gap: .4rem;
+  justify-content: center;
+  width: 100%;
+}
+.tile{
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  border: .1rem solid #000;
+  height: 3rem;
+  max-width: 3.4rem;
+  list-style: none;
+  font-size: 2rem;
+}
+
+
+.keyboard-row {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  width: 100%;
+  margin-bottom: .4rem; 
+  list-style: none; 
+  padding: 0;
+}
+
+.key-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  flex: 1;
+  height: 3.4rem;
+  margin: 0 2px; 
+  max-width: 3.6rem; 
+  background-color: #818384;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: .4rem;
+}
+
+.key-button.wide {
+  flex: 1.5;
+  max-width: 80px;
+}
